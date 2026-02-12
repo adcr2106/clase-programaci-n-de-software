@@ -4,3 +4,5 @@ def sum(a: int, s) -> int:
 
 print("hola")
 x = 2
+
+c = "cambio"
